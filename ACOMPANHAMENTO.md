@@ -1,8 +1,8 @@
 # Acompanhamento da construção do site
 
-**Ponto de retomada em 19 de novembro de 2026, após a aula 25.** O menu móvel e as descrições das nove páginas estão concluídos. A marca HANSEN foi aplicada, testada e aprovada pelo autor. A paleta laranja, preto e branco foi aplicada à folha de estilos compartilhada, com revisão do código e cálculo do contraste das combinações de texto. O teste visual da nova paleta pelo autor está pendente. O último commit conferido na branch `main` foi `800da1a` (“Atualização javaScript”). As alterações de marca, cores e documentação aguardam commit.
+**Ponto de retomada em 11 de dezembro de 2026, após a revisão da aula 26.** O projeto foi clonado na pasta `C:\Users\PC-01\projetosads\projeto4-meusite`, que passa a ser a referência para as próximas aulas. O último commit consultado foi `9c6f505` (“Atualização do nome e cores”). O atalho “Pular para o conteúdo” foi digitado pelo autor e revisado por leitura nas nove páginas. O teste desse atalho no navegador aguarda confirmação do autor.
 
-**Próximo ponto de retomada — aula 26.** Apresentar o próximo exercício no chat, com código, explicações e indicação do local de cada alteração. O autor fará a digitação e os testes. A revisão final e a preparação para publicação continuam pendentes no plano.
+**Próximo ponto de retomada.** Confirmar o teste da aula 26 usando Tab, Enter e Tab na página inicial. O atalho deve aparecer, levar ao conteúdo principal e permitir avançar para “Conheça os sistemas”. Depois, seguir para a aula 27 com código explicado no chat e digitado pelo autor. A revisão final e a preparação para publicação continuam pendentes.
 
 **Atualização de marca antes da aula 26.** Por solicitação expressa do autor, o assistente aplicou HANSEN aos títulos, descrições, textos, cabeçalhos e rodapés. Os produtos passaram a HANSEN Escola, HANSEN Caixa, HANSEN Relacionamento e HANSEN Gestão. As quatro páginas foram renomeadas para `hansen-*.html`, com atualização dos links no site e nos documentos. O domínio contratado registrado no plano é `santustech.com.br`.
 
@@ -50,6 +50,7 @@ Na aula 25, o assistente inseriu as descrições com autorização do autor. O a
 | 24. Menu móvel com JavaScript | Inseridos botão de abrir e fechar, vínculo com o script usando `defer` e identificação do menu nas nove páginas. O script atualiza `aria-expanded` e o texto do botão. Esc fecha o menu móvel quando o foco está em seus links e devolve o foco ao botão. Código revisado por leitura e testes confirmados pelo autor. | [menu.js](js/menu.js), regras de `.botao-menu` e `.menu-pronto` no [CSS](css/estilos.css) e cabeçalhos das nove páginas. |
 | 25. Descrições das páginas | O assistente acrescentou uma `meta description` própria em cada página, após o título e antes do CSS. Foram conferidas nove ocorrências em nove arquivos e a formatação das alterações. O autor considerou a etapa concluída. | Elemento `meta` com `name="description"` no `head` de cada HTML. |
 | Ajustes antes da aula 26 | Aplicadas, a pedido do autor, a marca HANSEN e a paleta laranja, preto e branco. A marca foi testada e aprovada. As cores foram revisadas no código e aguardam teste visual pelo autor. | Nove páginas HTML, [folha de estilos](css/estilos.css) e [plano do site](PLANO-DO-SITE.md). |
+| 26. Pular para o conteúdo | Inserido o atalho antes do cabeçalho das nove páginas, com destino em `<main id="conteudo" tabindex="-1">`. As regras `.pular-conteudo` e `.pular-conteudo:focus` usam a paleta HANSEN e estão fora do bloco `@media`. Digitação revisada por leitura em 11 de dezembro de 2026. Teste no navegador pendente de confirmação. | Nove arquivos HTML e [folha de estilos](css/estilos.css) na nova pasta do projeto. |
 
 ## Entregas concluídas e próximas entregas
 
@@ -71,6 +72,8 @@ As marcações concluídas abaixo registram a construção e a revisão do códi
 - [x] **Descrições das páginas.** Uma descrição própria inserida e conferida no `head` de cada um dos nove arquivos HTML.
 - [x] **Marca HANSEN.** Nome da empresa e dos quatro produtos atualizado, páginas renomeadas e links conferidos. Teste no navegador e aprovação confirmados pelo autor.
 - [x] **Paleta laranja, preto e branco.** Cores aplicadas aos estilos existentes e registradas no plano para as próximas etapas.
+- [x] **Atalho para o conteúdo.** HTML e CSS da aula 26 digitados e revisados nas nove páginas.
+- [ ] **Teste do atalho pelo teclado.** Confirmar o percurso Tab, Enter e Tab no navegador.
 - [ ] **Teste visual da nova paleta.** Conferir textos, cartões, botões, menu móvel e rodapé, incluindo passagem do ponteiro e foco pelo teclado.
 - [ ] **Revisão final.** Testar navegação por teclado, links e contato no celular e no computador. Revisar os títulos das abas, a situação dos produtos e as descrições das imagens que forem usadas.
 - [ ] **Publicação.** Conferir domínio e pasta de publicação na Locaweb, preservar eventual conteúdo existente e enviar os arquivos. Abrir o domínio por HTTPS e repetir os testes de navegação e contato no site publicado.
