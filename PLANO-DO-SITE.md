@@ -1,19 +1,19 @@
-# Plano de construção do site da HANSEN
+# Plano de construção do site da SANTUS
 
-O site deve ajudar o visitante a reconhecer uma solução para sua rotina, entender o que ela faz e conversar com a HANSEN. Dois percursos orientarão a construção e a revisão do site. Um diretor de escola deve conseguir descobrir como funciona a emissão de boletins. Um comerciante deve conseguir verificar se o caixa aceita Pix e entrar em contato.
+O site deve ajudar o visitante a reconhecer uma solução para sua rotina, entender o que ela faz e conversar com a SANTUS. Dois percursos orientarão a construção e a revisão do site. Um diretor de escola deve conseguir descobrir como funciona a emissão de boletins. Um comerciante deve conseguir verificar se o caixa aceita Pix e entrar em contato.
 
 ## Público e conteúdo
 
-A HANSEN nasceu em 2026, em Teresina (PI), fundada por um professor de Física da rede pública. O primeiro produto surgiu do trabalho com notas e boletins em uma escola. A procura de comerciantes por controle de vendas e estoque deu origem ao HANSEN Caixa.
+A SANTUS nasceu em 2026, em Teresina (PI), fundada por um professor de Física da rede pública. O primeiro produto surgiu do trabalho com notas e boletins em uma escola. A procura de comerciantes por controle de vendas e estoque deu origem ao SANTUS Caixa.
 
 O site se dirige a escolas, cursos livres, comércios e pequenas e médias empresas. A implantação presencial atende Piauí e Maranhão. Suporte, treinamento e ajustes também podem acontecer a distância.
 
 | Produto | O que o visitante precisa encontrar |
 | --- | --- |
-| HANSEN Escola | Matrículas, documentos, frequência, notas e boletins. Explicar o que a secretaria, os professores e as famílias podem fazer. |
-| HANSEN Caixa | Venda no balcão, recebimento em dinheiro, cartão ou Pix, comprovante, abertura e fechamento de caixa e baixa no estoque. |
-| HANSEN Relacionamento | CRM **em desenvolvimento**. Apresentar os recursos previstos para histórico de contatos, acompanhamento de negociações e lembretes de retorno. |
-| HANSEN Gestão | ERP **em desenvolvimento**. Apresentar os recursos previstos para compras, estoque, contas a pagar e a receber, notas e relatórios. |
+| SANTUS Escola | Matrículas, documentos, frequência, notas e boletins. Explicar o que a secretaria, os professores e as famílias podem fazer. |
+| SANTUS Caixa | Venda no balcão, recebimento em dinheiro, cartão ou Pix, comprovante, abertura e fechamento de caixa e baixa no estoque. |
+| SANTUS Relacionamento | CRM **em desenvolvimento**. Apresentar os recursos previstos para histórico de contatos, acompanhamento de negociações e lembretes de retorno. |
+| SANTUS Gestão | ERP **em desenvolvimento**. Apresentar os recursos previstos para compras, estoque, contas a pagar e a receber, notas e relatórios. |
 
 ## Mapa do site
 
@@ -26,7 +26,7 @@ O site se dirige a escolas, cursos livres, comércios e pequenas e médias empre
 | Serviços | Implantação e migração de dados, treinamento, suporte técnico e customização. Indicar como e onde a equipe atende. |
 | Contato | WhatsApp comercial como ação principal e e-mail como alternativa. Incluir Instagram se a empresa decidir divulgá-lo. |
 
-No cabeçalho, usar o nome HANSEN por extenso. Os cartões podem ser apresentados com texto enquanto a empresa prepara imagens. A seção de depoimentos entrará na página inicial quando houver relatos reais com autorização para publicação.
+No cabeçalho, usar o nome SANTUS por extenso. Os cartões podem ser apresentados com texto enquanto a empresa prepara imagens. A seção de depoimentos entrará na página inicial quando houver relatos reais com autorização para publicação.
 
 ## Paleta de cores
 
@@ -55,6 +55,6 @@ Os botões recebem fundo preto e texto branco ao passar o ponteiro. Os novos est
 
 ## Forma de trabalho
 
-O autor digita o código no VS Code, testa no navegador e salva os marcos no Git. A orientação acontece em passos curtos, com revisão do código digitado. A execução do código do site pelo assistente depende de pedido expresso do autor.
+A partir da etapa 27, por autorização do autor em 13 de dezembro de 2026, o assistente implementa e confere uma etapa por vez, apresenta o código alterado e explica o processo no chat. O autor estuda, testa e dá o OK antes de começar a próxima etapa. A implementação e as verificações locais estão autorizadas; o avanço para a etapa seguinte depende desse OK. Os marcos continuam sendo salvos no Git.
 
 As fases acima descrevem o projeto inteiro. As aulas dividem essas fases em exercícios menores. Para saber onde a construção parou, consulte o [guia de acompanhamento](ACOMPANHAMENTO.md).

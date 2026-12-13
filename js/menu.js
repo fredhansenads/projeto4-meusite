@@ -2,6 +2,8 @@ const botaoMenu = document.querySelector('.botao-menu');
 const menuPrincipal = document.querySelector('#menu-principal');
 
 if (botaoMenu && menuPrincipal) {
+  const cabecalho = botaoMenu.closest('header');
+
   function atualizarMenu(aberto) {
     botaoMenu.setAttribute('aria-expanded', String(aberto));
     botaoMenu.textContent = aberto ? 'Fechar menu' : 'Abrir menu';
@@ -12,12 +14,14 @@ if (botaoMenu && menuPrincipal) {
     atualizarMenu(!estaAberto);
   });
 
-  menuPrincipal.addEventListener('keydown', function (evento) {
-    if (evento.key === 'Escape' && botaoMenu.offsetWidth > 0) {
+  cabecalho.addEventListener('keydown', function (evento) {
+    const estaAberto = botaoMenu.getAttribute('aria-expanded') === 'true';
+
+    if (evento.key === 'Escape' && estaAberto && botaoMenu.offsetWidth > 0) {
       atualizarMenu(false);
       botaoMenu.focus();
     }
   });
 
-  botaoMenu.closest('header').classList.add('menu-pronto');
+  cabecalho.classList.add('menu-pronto');
 }
