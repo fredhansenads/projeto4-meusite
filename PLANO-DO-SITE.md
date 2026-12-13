@@ -58,3 +58,7 @@ Os botões recebem fundo preto e texto branco ao passar o ponteiro. Os novos est
 A partir da etapa 27, por autorização do autor em 13 de dezembro de 2026, o assistente implementa e confere uma etapa por vez, apresenta o código alterado e explica o processo no chat. O autor estuda, testa e dá o OK antes de começar a próxima etapa. A implementação e as verificações locais estão autorizadas; o avanço para a etapa seguinte depende desse OK. Os marcos continuam sendo salvos no Git.
 
 As fases acima descrevem o projeto inteiro. As aulas dividem essas fases em exercícios menores. Para saber onde a construção parou, consulte o [guia de acompanhamento](ACOMPANHAMENTO.md).
+
+## Preparação da publicação
+
+Na etapa 30, o autor confirmou hospedagem Linux na Locaweb. Na etapa 31, esclareceu que os sistemas existentes estão na VPS e que ainda não publicou nada na Hospedagem de Sites. O pacote local é gerado por [gerar-pacote.ps1](gerar-pacote.ps1). O [guia de publicação](PUBLICACAO.md) registra os arquivos incluídos e as verificações necessárias antes do envio, com preservação dos subdomínios e do conteúdo existente.

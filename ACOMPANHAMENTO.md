@@ -1,8 +1,8 @@
 # Acompanhamento da construção do site
 
-**Ponto de retomada em 13 de dezembro de 2026, após a verificação da etapa 29.** O projeto está em `C:\Users\PC-01\projetosads\projeto4-meusite`. Após o OK da etapa 28, o assistente verificou o site em uma instância isolada do Chrome. As nove páginas passaram nas larguras de 320, 768 e 1440 pixels. Os testes de teclado e de navegação sem JavaScript também passaram. Nenhuma alteração no código do site foi necessária nesta etapa; aguarda OK do autor.
+**Ponto de retomada em 13 de dezembro de 2026, etapa 32 em andamento.** O autor conseguiu acessar o WebFTP, mostrou a raiz da conta e confirmou que `public_html` está vazia. A etapa 31 foi concluída com base nessa confirmação; não havia arquivos informados nessa pasta para copiar. Após o OK para a etapa 32, o assistente regenerou o ZIP, extraiu em `publicacao/site` e conferiu os 11 arquivos por SHA-256. O controle do navegador segue indisponível por erro de diretório; envio remoto e verificação do endereço temporário ainda pendentes.
 
-**Próximo ponto de retomada.** Após o OK da etapa 29, iniciar a etapa 30: preparar os arquivos para publicação e identificar o ambiente de hospedagem da Locaweb e o domínio que será utilizado. O site ainda não foi publicado; os testes do domínio, HTTPS e dos canais de contato após a publicação permanecem pendentes.
+**Próximo ponto de retomada.** Continuar a etapa 32: transferir os nove HTMLs e as pastas `css` e `js` de `publicacao/site` para dentro de `public_html`, com `index.html` diretamente nessa pasta. Conferir a listagem remota e o endereço temporário `santustech1.hospedagemdesites.ws` informado no painel. O autor fará o envio pelo WebFTP já conectado enquanto o controle do navegador estiver indisponível. Não alterar DNS ou VPS nesta etapa.
 
 **Marca atualizada em 13 de dezembro de 2026.** Por solicitação expressa do autor, o assistente aplicou SANTUS aos títulos, descrições, textos, cabeçalhos e rodapés. Os produtos passaram a SANTUS Escola, SANTUS Caixa, SANTUS Relacionamento e SANTUS Gestão. As quatro páginas foram renomeadas para `santus-*.html`, com atualização dos links no site e nos documentos. O domínio contratado registrado no plano é `santustech.com.br`.
 
@@ -54,6 +54,9 @@ Na aula 25, o assistente inseriu as descrições com autorização do autor. O a
 | 27. Estrutura visual compartilhada | Aplicado `box-sizing: border-box` global; removida a margem padrão do corpo; usado Flexbox com altura mínima da tela e conteúdo principal flexível para posicionar o rodapé em páginas curtas. Textos longos podem quebrar linha. Implementação pelo assistente autorizada pelo autor. OK para avançar recebido em 13 de dezembro de 2026. | [Folha de estilos](css/estilos.css), regras universais, `body` e `main`. |
 | 28. Revisão técnica da navegação | Inserido `aria-current="page"` em Início. O cabeçalho passa a receber eventos de teclado para fechar o menu móvel com Esc tanto no botão quanto nos links, quando o menu está aberto. Conferidas nove páginas e 109 referências locais, sem destinos ausentes; script verificado em simulação isolada de eventos. Teste no navegador e OK pendentes. | [Página inicial](index.html) e [script do menu](js/menu.js). |
 | 29. Conferência no navegador | Verificadas nove páginas no Chrome em 320, 768 e 1440 pixels (27 combinações), sem transbordamento horizontal nem sobreposição do rodapé. Conferidas uma ou duas colunas nos cartões, menu móvel, atalho Tab/Enter/Tab, Esc no botão e nos links, rodapé de Contato em tela de 1440 × 1600 e navegação sem JavaScript. Sem exceções JavaScript durante os testes. Revisadas três capturas. Nenhuma mudança no código do site foi necessária. | HTML, CSS e JavaScript existentes. Relatório e capturas locais gerados fora do projeto. OK do autor pendente. |
+| 30. Pacote de publicação | Criados `gerar-pacote.ps1`, `PUBLICACAO.md` e `.gitignore`. Gerado `publicacao/santus-site.zip` com nove HTMLs, um CSS e um JavaScript. Verificados os caminhos e a igualdade do conteúdo de todas as entradas com SHA-256; pasta gerada confirmada como ignorada pelo Git. Autor confirmou Linux e subdomínios existentes. | [Gerador](gerar-pacote.ps1), [guia](PUBLICACAO.md) e pacote local em `publicacao/`. Nenhum envio remoto. |
+| 31. Destino e acesso | O autor conseguiu entrar no WebFTP, enviou captura da raiz da conta e confirmou `public_html` vazia. Não havia conteúdo informado nessa pasta para backup. Etapa concluída; a causa da falha anterior de login não foi informada. | Captura do WebFTP e confirmação do autor. Sistemas existentes permanecem na VPS. |
+| 32. Envio e teste temporário — em andamento | OK recebido para o envio. Pacote regenerado e extraído em `publicacao/site`; os 11 arquivos foram comparados com a origem por SHA-256. Acesso automatizado ao navegador indisponível. Transferência remota pelo autor e teste no endereço temporário pendentes. | Pasta local `publicacao/site`, WebFTP e [guia de publicação](PUBLICACAO.md). |
 
 ## Entregas concluídas e próximas entregas
 
@@ -83,8 +86,11 @@ As marcações concluídas abaixo registram a construção e a revisão do códi
 - [x] **Revisão técnica da etapa 28.** Referências locais conferidas e ajustes do menu implementados e verificados.
 - [x] **Validação da etapa 28.** OK do autor recebido; fechamento do menu com Esc no botão e nos links verificado no Chrome na etapa 29.
 - [x] **Conferência da etapa 29.** Layout e teclado verificados no Chrome nas condições registradas acima.
-- [ ] **Aprovação da etapa 29.** Aguardar OK do autor para preparar a publicação.
+- [x] **Aprovação da etapa 29.** OK do autor recebido para preparar a publicação.
 - [ ] **Revisão final.** Testar navegação por teclado, links e contato no celular e no computador. Revisar os títulos das abas, a situação dos produtos e as descrições das imagens que forem usadas.
+- [x] **Pacote da etapa 30.** ZIP com 11 arquivos gerado e conferido. Gerador e guia disponíveis no projeto.
+- [x] **Aprovação da etapa 30.** OK do autor recebido para iniciar a conferência do destino e preparar o backup.
+- [x] **Destino na Locaweb.** WebFTP acessado pelo autor; `public_html` confirmada vazia. Sistemas atuais estão na VPS, cujos apontamentos permanecem preservados.
 - [ ] **Publicação.** Conferir domínio e pasta de publicação na Locaweb, preservar eventual conteúdo existente e enviar os arquivos. Abrir o domínio por HTTPS e repetir os testes de navegação e contato no site publicado.
 
 ## Informações e materiais que dependem da empresa
@@ -92,6 +98,7 @@ As marcações concluídas abaixo registram a construção e a revisão do códi
 | Item | Situação e ação quando estiver disponível |
 | --- | --- |
 | WhatsApp e e-mail | Definidos e publicados no código da página Contato. WhatsApp comercial (86) 99939-7804 e e-mail fredhansenfisico@gmail.com. O autor confirmou os testes dos dois links. |
+| Hospedagem e subdomínios | Hospedagem GO Linux na Locaweb. Sistemas existentes na VPS. Autor conseguiu acessar o WebFTP e confirmou `public_html` vazia. Endereço temporário exibido no painel: `santustech1.hospedagemdesites.ws`. |
 | Instagram | Perfil a definir. Incluir apenas se for um canal público da empresa. |
 | Logotipo e imagens | A empresa ainda vai preparar esses materiais. Por enquanto, a identidade no cabeçalho usa o nome por extenso e os produtos são apresentados em texto. |
 | Depoimentos | Aguardar relatos reais e autorização para divulgar. Depois, inserir a seção planejada na página inicial. |
