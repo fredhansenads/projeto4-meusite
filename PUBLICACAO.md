@@ -1,6 +1,6 @@
 # Preparação da publicação — SANTUS
 
-Etapa 30, preparada em 13 de dezembro de 2026. O pacote é local; nada foi enviado à hospedagem.
+Preparação iniciada na etapa 30. A primeira versão foi enviada pelo autor na etapa 32 e conferida remotamente. Na etapa 33, o autor solicitou um novo visual local; essa renovação aguarda aprovação antes do reenvio.
 
 ## Ambiente informado pelo autor
 
@@ -20,7 +20,7 @@ No terminal PowerShell, dentro da pasta do projeto:
 
 O script recria `publicacao/santus-site.zip` com os arquivos atuais. Gere novamente após qualquer alteração no HTML, CSS ou JavaScript. O ZIP contém uma cópia do site no momento da geração; ele não se atualiza sozinho.
 
-O script usa uma lista explícita de 11 arquivos. Se acrescentarmos imagens ou outros recursos, também precisaremos incluí-los nessa lista. Documentos de estudo, histórico Git e o próprio script ficam fora do pacote. A pasta `publicacao/` é ignorada pelo Git por conter arquivos gerados.
+O script usa uma lista explícita de 12 arquivos desde a inclusão de `js/tema.js` no complemento da etapa 33. O pacote deve ser regenerado após aprovação para receber o novo visual e os temas. Se acrescentarmos imagens ou outros recursos, também precisaremos incluí-los nessa lista. Documentos de estudo, histórico Git e o próprio script ficam fora do pacote. A pasta `publicacao/` é ignorada pelo Git por conter arquivos gerados.
 
 Estrutura dentro do ZIP:
 
@@ -38,6 +38,7 @@ css/
   estilos.css
 js/
   menu.js
+  tema.js
 ```
 
 O `index.html` está diretamente na raiz do ZIP. Para publicar, extraia o pacote localmente e envie esses arquivos e pastas ao diretório correto. Apenas colocar o ZIP no servidor não publica as páginas.
@@ -60,8 +61,8 @@ O painel também oferece WebFTP em **Arquivos e FTP**, para gerenciar os arquivo
 
 - Preparação local concluída.
 - Conteúdo do pacote conferido contra os arquivos de origem.
-- Etapas 30 e 31 aprovadas. Etapa 32 autorizada e em andamento: pacote extraído em `publicacao/site`, com 11 arquivos conferidos. O envio pelo WebFTP e a verificação do site remoto ainda estão pendentes.
-- Nenhum arquivo remoto ou configuração de domínio foi alterado nesta etapa.
+- A versão anterior foi enviada pelo autor à pasta correta e teve os 11 arquivos conferidos remotamente (HTTP 200 e conteúdo idêntico ao pacote). A renovação visual da etapa 33 está apenas nos arquivos locais, aguardando aprovação.
+- Nenhuma alteração remota foi realizada pelo assistente durante a renovação visual. DNS e VPS permanecem preservados.
 Durante o diagnóstico do login, foi orientado o teste com host alternativo conforme a [documentação de acesso FTP](https://www.locaweb.com.br/ajuda/wiki/como-ver-os-dados-de-acesso-ao-ftp-hospedagem-de-sites/). O autor conseguiu acessar depois; a causa e a solução específica do erro anterior não foram informadas.
 
 ## Etapa 32 — arquivos extraídos para envio
@@ -70,6 +71,16 @@ A pasta local `publicacao/site` contém os nove HTMLs e as pastas `css` e `js`, 
 
 A pasta local `site` serve apenas para organizar a extração. O destino remoto deve receber seu conteúdo diretamente, sem acrescentar uma pasta intermediária. O ZIP fica no computador.
 
-Como o controle automatizado do navegador apresentou erro de diretório, o autor fará essa transferência no WebFTP já conectado. Depois, conferir a listagem e testar o domínio temporário exibido no painel: `santustech1.hospedagemdesites.ws`. O painel também mostrou o endereço SSL compartilhado `https://santustech1.websiteseguro.com`.
+O autor realizou a primeira transferência pelo WebFTP. A listagem final mostrou os nove HTMLs e as pastas `css` e `js` diretamente em `public_html`. O assistente confirmou resposta HTTP 200 em `http://santustech1.hospedagemdesites.ws/` e `https://santustech1.websiteseguro.com/`, além da igualdade dos 11 recursos com o pacote da primeira versão.
 
-A transferência e os testes remotos ainda não foram confirmados. Os dados e apontamentos da VPS permanecem fora do escopo desta etapa.
+A primeira transferência foi conferida. A versão renovada da etapa 33 aguarda aprovação local antes de reenvio. Os dados e apontamentos da VPS permanecem fora do escopo dessa renovação.
+## Novo visual da etapa 33
+
+O ZIP e a pasta extraída serão atualizados após a aprovação do novo visual. Para avaliar esta versão, abra o index.html da raiz do projeto. Não use a pasta publicacao/site para avaliar o redesign enquanto ela contiver o pacote anterior.
+
+## Inclusão do seletor de tema
+
+O gerador foi atualizado para incluir `js/tema.js`: nove HTMLs, um CSS e dois scripts, totalizando 12 arquivos. Após a aprovação, regenerar o ZIP e a pasta de envio. Ao reenviar, conferir também `public_html/js/tema.js`. Os registros de 11 arquivos acima descrevem a primeira versão já enviada, anterior ao redesign e ao seletor de tema.
+
+Para conferir a persistência entre páginas, use o site servido por HTTP/HTTPS: o teste automatizado utilizou um servidor local temporário. Ao abrir arquivos diretamente com `file:`, o armazenamento pode ser tratado de forma diferente pelo navegador.
+A padronização das aberturas de Empresa, Produtos, Serviços e Contato também integra a etapa 33 local. Após aprovação, regenerar o pacote para incluir os quatro HTMLs atualizados; o total permanece em 12 arquivos.

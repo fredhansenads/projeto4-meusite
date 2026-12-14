@@ -14,6 +14,7 @@ $arquivos = @(
   'santus-relacionamento.html'
   'css/estilos.css'
   'js/menu.js'
+  'js/tema.js'
 )
 
 # PSScriptRoot e a pasta onde este script esta salvo.

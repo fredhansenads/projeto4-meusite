@@ -8,6 +8,7 @@
       name="description"
       content="Conheça a proposta do SANTUS Gestão, ERP em desenvolvimento para reunir compras, estoque, notas, contas a pagar e a receber e relatórios financeiros."
     />
+    <script src="js/tema.js"></script>
     <link rel="stylesheet" href="css/estilos.css" />
     <script src="js/menu.js" defer></script>
   </head>
@@ -15,6 +16,16 @@
     <a class="pular-conteudo" href="#conteudo"> Pular para o conteúdo </a>
     <header>
       <p><a href="index.html">SANTUS</a></p>
+      <button
+        class="botao-tema"
+        type="button"
+        aria-pressed="false"
+        title="Ativar tema escuro"
+        hidden
+      >
+        <span class="icone-tema" aria-hidden="true"></span>
+        <span class="rotulo-tema">Tema escuro</span>
+      </button>
       <button
         class="botao-menu"
         type="button"
@@ -38,7 +49,7 @@
     <main id="conteudo" tabindex="-1">
       <section>
         <h1>SANTUS Gestão</h1>
-        <p><strong>Em desenvolvimento</strong></p>
+        <p><strong class="status-produto">Em desenvolvimento</strong></p>
         <p>
           ERP para pequenas e médias empresas, como distribuidoras, lojas e
           prestadores de serviço.
@@ -51,7 +62,7 @@
         </p>
       </section>
 
-      <section>
+      <section class="grade-funcionalidades">
         <h2>Funcionalidades previstas</h2>
 
         <article>

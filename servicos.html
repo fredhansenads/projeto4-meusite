@@ -8,6 +8,7 @@
       name="description"
       content="Implantação, migração de dados, treinamento, suporte e customização de sistemas. Atendimento presencial no Piauí e no Maranhão."
     />
+    <script src="js/tema.js"></script>
     <link rel="stylesheet" href="css/estilos.css" />
     <script src="js/menu.js" defer></script>
   </head>
@@ -15,6 +16,16 @@
     <a class="pular-conteudo" href="#conteudo"> Pular para o conteúdo </a>
     <header>
       <p><a href="index.html">SANTUS</a></p>
+      <button
+        class="botao-tema"
+        type="button"
+        aria-pressed="false"
+        title="Ativar tema escuro"
+        hidden
+      >
+        <span class="icone-tema" aria-hidden="true"></span>
+        <span class="rotulo-tema">Tema escuro</span>
+      </button>
       <button
         class="botao-menu"
         type="button"
@@ -36,9 +47,36 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-      <h1>Serviços para sua escola ou empresa</h1>
+      <section class="abertura" aria-labelledby="titulo-servicos">
+        <div class="abertura-texto">
+          <p class="sobretitulo">Serviços · Acompanhamento da sua equipe</p>
+          <h1 id="titulo-servicos">Da implantação ao suporte. <span>Conte com a SANTUS.</span></h1>
+          <p>Instalamos e configuramos os sistemas, treinamos sua equipe e acompanhamos as dúvidas do dia a dia. Também adaptamos funcionalidades à rotina da sua escola ou empresa.</p>
+          <div class="acoes">
+            <a class="botao-principal" href="#implantacao">Conheça nossos serviços</a>
+            <a class="botao-secundario" href="contato.html">Converse com a SANTUS</a>
+          </div>
+        </div>
+        <aside class="painel-areas" aria-label="Atendimento perto de você.">
+          <p>Atendimento perto de você.</p>
+          <ul>
+            <li>
+              <strong>Implantação presencial</strong>
+              <span>Instalação, configuração e migração de dados no Piauí e no Maranhão.</span>
+            </li>
+            <li>
+              <strong>Treinamento e suporte</strong>
+              <span>Orientação para sua equipe, também a distância, por WhatsApp e e-mail.</span>
+            </li>
+            <li>
+              <strong>Customização</strong>
+              <span>Ajustes de funcionalidades conforme a rotina de cada cliente.</span>
+            </li>
+          </ul>
+        </aside>
+      </section>
 
-      <section>
+      <section id="implantacao">
         <h2>Implantação e migração de dados</h2>
         <p>
           Instalamos e configuramos o sistema e migramos os dados que sua equipe

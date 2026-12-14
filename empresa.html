@@ -8,6 +8,7 @@
       name="description"
       content="Conheça a história da SANTUS, criada por um professor de Física em Teresina para desenvolver sistemas para escolas e pequenos negócios."
     />
+    <script src="js/tema.js"></script>
     <link rel="stylesheet" href="css/estilos.css" />
     <script src="js/menu.js" defer></script>
   </head>
@@ -15,6 +16,16 @@
     <a class="pular-conteudo" href="#conteudo"> Pular para o conteúdo </a>
     <header>
       <p><a href="index.html">SANTUS</a></p>
+      <button
+        class="botao-tema"
+        type="button"
+        aria-pressed="false"
+        title="Ativar tema escuro"
+        hidden
+      >
+        <span class="icone-tema" aria-hidden="true"></span>
+        <span class="rotulo-tema">Tema escuro</span>
+      </button>
       <button
         class="botao-menu"
         type="button"
@@ -36,16 +47,36 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-      <section>
-        <h1>Nossa história começou em uma escola de Teresina</h1>
-        <p>
-          A SANTUS nasceu em 2026, em Teresina, no Piauí. Foi criada por um
-          professor de Física da rede pública que via escolas e pequenos
-          negócios perderem tempo com planilhas, papel e sistemas caros.
-        </p>
+      <section class="abertura" aria-labelledby="titulo-empresa">
+        <div class="abertura-texto">
+          <p class="sobretitulo">Empresa · Teresina, Piauí</p>
+          <h1 id="titulo-empresa">Da escola ao comércio. <span>Conheça a SANTUS.</span></h1>
+          <p>A SANTUS nasceu em 2026, em Teresina, no Piauí. Foi criada por um professor de Física da rede pública que via escolas e pequenos negócios perderem tempo com planilhas, papel e sistemas caros.</p>
+          <div class="acoes">
+            <a class="botao-principal" href="#historia">Conheça nossa história</a>
+            <a class="botao-secundario" href="contato.html">Converse com a SANTUS</a>
+          </div>
+        </div>
+        <aside class="painel-areas" aria-label="Uma história feita na prática.">
+          <p>Uma história feita na prática.</p>
+          <ul>
+            <li>
+              <strong>Educação na origem</strong>
+              <span>O SANTUS Escola foi o primeiro produto da empresa.</span>
+            </li>
+            <li>
+              <strong>Soluções para o comércio</strong>
+              <span>O SANTUS Caixa nasceu da necessidade de organizar vendas e estoque.</span>
+            </li>
+            <li>
+              <strong>Presença regional</strong>
+              <span>Implantação no Piauí e no Maranhão, com suporte também a distância.</span>
+            </li>
+          </ul>
+        </aside>
       </section>
 
-      <section>
+      <section id="historia">
         <h2>O primeiro sistema nasceu da rotina escolar</h2>
         <p>
           Na escola, a secretaria refazia boletins à mão e os professores

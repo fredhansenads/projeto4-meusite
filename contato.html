@@ -8,6 +8,7 @@
       name="description"
       content="Fale com a SANTUS pelo WhatsApp ou e-mail para conhecer nossos sistemas e esclarecer dúvidas sobre implantação, treinamento e suporte."
     />
+    <script src="js/tema.js"></script>
     <link rel="stylesheet" href="css/estilos.css" />
     <script src="js/menu.js" defer></script>
   </head>
@@ -15,6 +16,16 @@
     <a class="pular-conteudo" href="#conteudo"> Pular para o conteúdo </a>
     <header>
       <p><a href="index.html">SANTUS</a></p>
+      <button
+        class="botao-tema"
+        type="button"
+        aria-pressed="false"
+        title="Ativar tema escuro"
+        hidden
+      >
+        <span class="icone-tema" aria-hidden="true"></span>
+        <span class="rotulo-tema">Tema escuro</span>
+      </button>
       <button
         class="botao-menu"
         type="button"
@@ -36,12 +47,43 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-      <h1>Converse com a SANTUS</h1>
-      <p>
-        Quer conhecer um sistema para sua escola ou empresa? Conte qual produto
-        despertou seu interesse e o que você precisa organizar. Se já usa um dos
-        nossos sistemas, informe o nome dele e a tarefa em que precisa de ajuda.
-      </p>
+      <section class="abertura" aria-labelledby="titulo-contato">
+        <div class="abertura-texto">
+          <p class="sobretitulo">Contato · Vamos conversar</p>
+          <h1 id="titulo-contato">Converse com a <span>SANTUS.</span></h1>
+          <p>
+            Quer conhecer um sistema para sua escola ou empresa? Conte qual
+            produto despertou seu interesse e o que você precisa organizar.
+            Se já usa um dos nossos sistemas, informe o nome dele e a tarefa
+            em que precisa de ajuda.
+          </p>
+          <div class="acoes">
+            <a class="botao-principal" href="https://wa.me/5586999397804">
+              Conversar pelo WhatsApp
+            </a>
+            <a class="botao-secundario" href="mailto:fredhansenfisico@gmail.com">
+              Enviar um e-mail
+            </a>
+          </div>
+        </div>
+        <aside class="painel-areas" aria-label="Como podemos ajudar">
+          <p>Como podemos ajudar</p>
+          <ul>
+            <li>
+              <strong>Conheça os sistemas</strong>
+              <span>Conte o que sua escola ou empresa precisa organizar.</span>
+            </li>
+            <li>
+              <strong>Implantação e treinamento</strong>
+              <span>Converse sobre os primeiros passos e a preparação da equipe.</span>
+            </li>
+            <li>
+              <strong>Suporte técnico</strong>
+              <span>Tire dúvidas e peça ajuda com o uso do seu sistema.</span>
+            </li>
+          </ul>
+        </aside>
+      </section>
 
       <section>
         <h2>Fale com nossa equipe</h2>

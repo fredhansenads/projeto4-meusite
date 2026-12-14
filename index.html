@@ -8,6 +8,7 @@
       name="description"
       content="Conheça a SANTUS, de Teresina. Sistemas para escolas e empresas, com implantação, treinamento, suporte e customização."
     />
+    <script src="js/tema.js"></script>
     <link rel="stylesheet" href="css/estilos.css" />
     <script src="js/menu.js" defer></script>
   </head>
@@ -15,6 +16,16 @@
     <a class="pular-conteudo" href="#conteudo"> Pular para o conteúdo </a>
     <header id="inicio">
       <p>SANTUS</p>
+      <button
+        class="botao-tema"
+        type="button"
+        aria-pressed="false"
+        title="Ativar tema escuro"
+        hidden
+      >
+        <span class="icone-tema" aria-hidden="true"></span>
+        <span class="rotulo-tema">Tema escuro</span>
+      </button>
       <button
         class="botao-menu"
         type="button"
@@ -35,19 +46,45 @@
     </header>
 
     <main id="conteudo" tabindex="-1">
-      <section>
-        <h1>Sistemas para a rotina de quem ensina, vende e administra</h1>
-        <p>
-          Desenvolvemos sistemas para escolas, cursos e pequenos e médios
-          negócios. Nossa história começou em Teresina, no Piauí.
-        </p>
-        <a class="botao-principal" href="#produtos">Conheça os sistemas</a>
+      <section class="abertura" aria-labelledby="titulo-inicial">
+        <div class="abertura-texto">
+          <p class="sobretitulo">Tecnologia feita em Teresina</p>
+          <h1 id="titulo-inicial">Sistemas para quem <span>ensina, vende e administra.</span></h1>
+          <p>
+            Mais organização para sua escola ou empresa. Desenvolvemos sistemas
+            para simplificar a rotina, com implantação, treinamento e suporte
+            perto de você.
+          </p>
+          <div class="acoes">
+            <a class="botao-principal" href="#produtos">Conheça os sistemas</a>
+            <a class="botao-secundario" href="contato.html">Converse com a SANTUS</a>
+          </div>
+        </div>
+        <aside class="painel-areas" aria-label="Áreas de atuação">
+          <p>Da sala de aula ao balcão.</p>
+          <ul>
+            <li>
+              <strong>Educação</strong>
+              <span>Matrículas, notas e frequência com o SANTUS Escola.</span>
+            </li>
+            <li>
+              <strong>Comércio</strong>
+              <span>Vendas, caixa e estoque com o SANTUS Caixa.</span>
+            </li>
+            <li>
+              <strong>Gestão e relacionamento</strong>
+              <span>ERP e CRM em desenvolvimento para sua empresa.</span>
+            </li>
+          </ul>
+        </aside>
       </section>
 
       <section id="produtos">
-        <h2>Nossos sistemas</h2>
+        <p class="sobretitulo">Soluções para o dia a dia</p>
+        <h2>Encontre o sistema para sua rotina.</h2>
         <div class="grade-produtos">
           <article>
+            <p class="etiqueta">Gestão escolar</p>
             <h3>SANTUS Escola</h3>
             <p>
               Sistema educacional para escolas públicas, particulares e cursos
@@ -61,6 +98,7 @@
           </article>
 
           <article>
+            <p class="etiqueta">Ponto de venda</p>
             <h3>SANTUS Caixa</h3>
             <p>
               Ponto de venda para mercadinhos, lojas, lanchonetes e padarias.
@@ -75,8 +113,9 @@
           </article>
 
           <article>
+            <p class="etiqueta">CRM</p>
             <h3>SANTUS Relacionamento</h3>
-            <p><strong>Em desenvolvimento</strong></p>
+            <p><strong class="status-produto">Em desenvolvimento</strong></p>
             <p>CRM para equipes de vendas e atendimento.</p>
             <p>
               O vendedor poderá consultar o histórico de contatos, acompanhar
@@ -89,8 +128,9 @@
           </article>
 
           <article>
+            <p class="etiqueta">ERP</p>
             <h3>SANTUS Gestão</h3>
-            <p><strong>Em desenvolvimento</strong></p>
+            <p><strong class="status-produto">Em desenvolvimento</strong></p>
             <p>
               ERP para pequenas e médias empresas, como lojas e distribuidoras.
             </p>
@@ -103,7 +143,7 @@
         </div>
       </section>
 
-      <section id="empresa">
+      <section id="empresa" class="bloco-historia">
         <h2>Nossa história começou em uma escola de Teresina</h2>
         <p>
           Em 2026, um professor de Física da rede pública fundou a SANTUS em
@@ -121,7 +161,7 @@
 
       <section id="servicos">
         <h2>Como ajudamos sua equipe</h2>
-        <ul>
+        <ul class="lista-servicos">
           <li>
             <strong>Implantação.</strong> Instalamos e configuramos o sistema e
             migramos os dados que sua equipe já utiliza. Oferecemos implantação
@@ -143,14 +183,14 @@
         </ul>
         <a href="servicos.html">Conheça nossos serviços</a>
       </section>
-      <section id="contato">
+      <section id="contato" class="convite-contato">
         <h2>Converse com a SANTUS</h2>
         <p>
           Conte o que sua escola ou empresa precisa. Podemos ajudar você a
           conhecer os sistemas e esclarecer dúvidas sobre implantação,
           treinamento e suporte.
         </p>
-        <a href="contato.html">Ir para a página de contato</a>
+        <a class="botao-principal" href="contato.html">Vamos conversar sobre sua rotina</a>
       </section>
     </main>
     <footer>

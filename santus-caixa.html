@@ -8,6 +8,7 @@
       name="description"
       content="Conheça o SANTUS Caixa. Registre vendas, receba em dinheiro, cartão ou Pix, atualize o estoque e faça a abertura e o fechamento do caixa."
     />
+    <script src="js/tema.js"></script>
     <link rel="stylesheet" href="css/estilos.css" />
     <script src="js/menu.js" defer></script>
   </head>
@@ -15,6 +16,16 @@
     <a class="pular-conteudo" href="#conteudo"> Pular para o conteúdo </a>
     <header>
       <p><a href="index.html">SANTUS</a></p>
+      <button
+        class="botao-tema"
+        type="button"
+        aria-pressed="false"
+        title="Ativar tema escuro"
+        hidden
+      >
+        <span class="icone-tema" aria-hidden="true"></span>
+        <span class="rotulo-tema">Tema escuro</span>
+      </button>
       <button
         class="botao-menu"
         type="button"
@@ -46,7 +57,7 @@
         </p>
       </section>
 
-      <section>
+      <section class="grade-funcionalidades">
         <h2>Do primeiro atendimento ao fechamento do caixa</h2>
 
         <article>

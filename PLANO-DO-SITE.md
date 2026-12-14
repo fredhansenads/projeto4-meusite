@@ -62,3 +62,21 @@ As fases acima descrevem o projeto inteiro. As aulas dividem essas fases em exer
 ## Preparação da publicação
 
 Na etapa 30, o autor confirmou hospedagem Linux na Locaweb. Na etapa 31, esclareceu que os sistemas existentes estão na VPS e que ainda não publicou nada na Hospedagem de Sites. O pacote local é gerado por [gerar-pacote.ps1](gerar-pacote.ps1). O [guia de publicação](PUBLICACAO.md) registra os arquivos incluídos e as verificações necessárias antes do envio, com preservação dos subdomínios e do conteúdo existente.
+
+## Renovação visual — etapa 33
+
+Em 13 de dezembro de 2026, o autor pediu um visual mais moderno antes de prosseguir com a publicação no domínio próprio. A marca permanece SANTUS, com laranja, preto e branco; transparências de preto e branco compõem bordas e superfícies neutras.
+
+A apresentação inicial usa um bloco preto, título grande com destaque laranja, dois caminhos de ação e um painel de áreas de atuação. Os cartões recebem categorias, bordas discretas, realce ao interagir e links alinhados. A história, os serviços e o contato ganham seções visualmente distintas. O CSS compartilhado aplica a tipografia, o cabeçalho, os botões e o rodapé às nove páginas. As páginas individuais de produtos também recebem grades de funcionalidades.
+
+A tipografia usa fontes do sistema. O layout usa `clamp()`, CSS Grid e Flexbox. O foco permanece visível pelo teclado e as transições respeitam a preferência por movimento reduzido. A revisão visual usa capturas reais do site no Chrome. Não foram adicionados depoimentos, números de clientes, imagens ou funcionalidades de produto não confirmados.
+
+A nova versão deve ser aprovada localmente pelo autor antes de substituir a versão anterior enviada à hospedagem.
+### Escolha de tema pelo visitante
+
+Como complemento da etapa 33, o autor solicitou modo claro (fundo branco e texto preto) e escuro (fundo preto e texto branco). O laranja permanece nos destaques. Um botão no cabeçalho permite alternar; a escolha fica no `localStorage`. No primeiro acesso, o script consulta a preferência do dispositivo. Sem escolha manual, acompanha mudanças dessa preferência; depois da escolha, respeita a opção salva.
+
+As variáveis de fundo, texto, superfície e bordas mudam com `data-tema` no elemento `html`. A abertura e o rodapé preservam a identidade preta com texto branco, e a faixa laranja mantém texto preto em ambos os modos. O script é carregado antes da folha de estilos para aplicar a escolha logo no início. Sem JavaScript, o seletor fica oculto e a navegação continua disponível. A restrição de armazenamento não impede a troca na página aberta.
+### Aberturas das páginas institucionais
+
+Empresa, Produtos, Serviços e Contato reutilizam o bloco de abertura da página inicial: fundo preto, texto branco, palavras em laranja, botões de navegação e painel lateral. A estrutura em duas colunas passa a uma coluna em telas menores e mantém essas cores nos dois temas. O conteúdo detalhado continua abaixo da abertura; no catálogo, os produtos mantêm as indicações de desenvolvimento.
